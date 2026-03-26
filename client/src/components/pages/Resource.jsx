@@ -1,6 +1,6 @@
 import React, {useEffect, useState} from 'react';
 
-import Project from '../modules/Project.js';
+import Project from '../modules/Project';
 
 import "../../utilities.css"
 

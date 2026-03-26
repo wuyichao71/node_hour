@@ -1,6 +1,6 @@
 import React, {useEffect, useState} from 'react';
 
-import Resource from './pages/Resource.js';
+import Resource from './pages/Resource';
 
 import "../utilities.css"
 

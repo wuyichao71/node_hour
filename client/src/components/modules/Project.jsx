@@ -63,7 +63,7 @@ const showFugaku = (data, userid) => {
             <table>
                 <thead>
                     <tr>
-                        <th>data</th>{}<th>used</th>{userid.map((item, idx) => <th key={idx}>{item.id + (item.label.length == 0 ? "" : "(" + item.label + ")")}</th>)}<th>expected</th>
+                        <th>date</th>{userid.map((item, idx) => <th key={idx}>{item.id + (item.label.length == 0 ? "" : "(" + item.label + ")")}</th>)}<th>used</th><th>expected</th>
                     </tr>
                 </thead>
                 <tbody>
